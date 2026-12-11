@@ -1,26 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./workintech.svg" />
-    <link rel="stylesheet" href="./style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workintech + 🍕</title>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./workintech.svg" />
 
-  <body>
-    <div id="app">
-      <div>
-        <a href="https://github.com/Workintech/fsweb-s5-bonus-challenge-html-pizza" target="_blank">
-          <img src="./workintech.svg" class="logo" alt="Workintech logo">
-        </a>
-        <h1>Hello Coder!</h1>
-        <p class="read-the-docs">
-          Click on the Workintech logo to see the Readme of the project
-        </p>
+  <!-- Google Fonts: Barlow, Roboto Condensed, Quattrocento, Satisfy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&family=Quattrocento:wght@400;700&family=Roboto+Condensed:wght@300;400;500;600;700&family=Satisfy&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+  <title>Teknolojik Yemekler</title>
+</head>
+
+<body>
+
+  <!--  Hero -->
+  <header class="hero">
+    <div class="hero__content">
+      <a href="./index.html" class="hero__logo">
+        <img src="./assets/iteration-1/logo.svg" alt="Teknolojik Yemekler">
+      </a>
+      <p class="hero__tagline">fırsatı kaçırma</p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span>KOD</span> <span>ACIKTIRIR</span></span>
+        <span class="hero__line"><span>PİZZA,</span> <span>DOYURUR</span></span>
+      </h1>
+      <a href="#" class="btn btn--primary btn--pill hero__btn">ACIKTIM</a>
+    </div>
+  </header>
+
+  <!--  Kategori menü  -->
+  <nav class="category-nav">
+    <ul class="category-nav__list">
+      <li><a href="#"><img src="./assets/iteration-2/icons/1.svg" alt="YENİ! Kore ikonu">YENİ! Kore</a></li>
+      <li><a href="#"><img src="./assets/iteration-2/icons/2.svg" alt="Pizza ikonu">Pizza</a></li>
+      <li><a href="#"><img src="./assets/iteration-2/icons/3.svg" alt="Burger ikonu">Burger</a></li>
+      <li><a href="#"><img src="./assets/iteration-2/icons/4.svg" alt="Kızartmalar ikonu">Kızartmalar</a></li>
+      <li><a href="#"><img src="./assets/iteration-2/icons/5.svg" alt="Fast food ikonu">Fast food</a></li>
+      <li><a href="#"><img src="./assets/iteration-2/icons/6.svg" alt="Gazlı İçecek ikonu">Gazlı İçecek</a></li>
+    </ul>
+  </nav>
+
+  <main class="home">
+
+    <!--  Kampanya kartları  -->
+    <section class="promo container">
+      <article class="promo-card promo-card--big">
+        <h2 class="promo-card__title promo-card__title--serif">Özel<br>Lezzetus</h2>
+        <p class="promo-card__text">Position:Absolute Acı Burger</p>
+        <a href="#" class="btn btn--light btn--pill">SİPARİŞ VER</a>
+      </article>
+
+      <article class="promo-card promo-card--dark">
+        <h2 class="promo-card__title">Hackathlon<br>Burger Menü</h2>
+        <a href="#" class="btn btn--light btn--pill">SİPARİŞ VER</a>
+      </article>
+
+      <article class="promo-card promo-card--light">
+        <h2 class="promo-card__title"><span class="text-red">Çoooook</span> hızlı<br>npm gibi kurye</h2>
+        <a href="#" class="btn btn--light btn--pill">SİPARİŞ VER</a>
+      </article>
+    </section>
+
+    <!-- Ürünler  -->
+    <section class="menu container">
+      <p class="menu__tagline">en çok paketlenen menüler</p>
+      <h2 class="menu__title">Acıktıran Kodlara Doyuran Lezzetler</h2>
+
+      <ul class="pill-list">
+        <li><a href="#" class="pill"><img src="./assets/iteration-2/icons/1.svg" alt="Ramen ikonu">Ramen</a></li>
+        <li><a href="#" class="pill pill--active"><img src="./assets/iteration-2/icons/2.svg" alt="Pizza ikonu">Pizza</a></li>
+        <li><a href="#" class="pill"><img src="./assets/iteration-2/icons/3.svg" alt="Burger ikonu">Burger</a></li>
+        <li><a href="#" class="pill"><img src="./assets/iteration-2/icons/4.svg" alt="French fries ikonu">French fries</a></li>
+        <li><a href="#" class="pill"><img src="./assets/iteration-2/icons/5.svg" alt="Fast food ikonu">Fast food</a></li>
+        <li><a href="#" class="pill"><img src="./assets/iteration-2/icons/6.svg" alt="Soft drinks ikonu">Soft drinks</a></li>
+      </ul>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-1.png" alt="Terminal Pizza">
+          <h3 class="product-card__name">Terminal Pizza</h3>
+          <div class="product-card__meta">
+            <span>4.9</span>
+            <span>(200)</span>
+            <strong>60₺</strong>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-2.png" alt="Position Absolute Acı Pizza">
+          <h3 class="product-card__name">Position Absolute Acı Pizza</h3>
+          <div class="product-card__meta">
+            <span>4.9</span>
+            <span>(200)</span>
+            <strong>60₺</strong>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-3.png" alt="useEffect Tavuklu Burger">
+          <h3 class="product-card__name">useEffect Tavuklu Burger</h3>
+          <div class="product-card__meta">
+            <span>4.9</span>
+            <span>(200)</span>
+            <strong>60₺</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+
+      <div class="site-footer__col site-footer__contact">
+        <img class="site-footer__logo" src="./assets/iteration-2/footer/logo-footer.svg" alt="Teknolojik Yemekler">
+        <address>
+          <ul class="contact-list">
+            <li>
+              <img src="./assets/iteration-2/footer/icons/icon-1.png" alt="konum ikonu">
+              <span>341 Londonderry Road,<br>İstanbul Türkiye</span>
+            </li>
+            <li>
+              <img src="./assets/iteration-2/footer/icons/icon-2.png" alt="e-posta ikonu">
+              <a href="mailto:aciktim@teknolojikyemekler.com">aciktim@teknolojikyemekler.com</a>
+            </li>
+            <li>
+              <img src="./assets/iteration-2/footer/icons/icon-3.png" alt="telefon ikonu">
+              <a href="tel:+902161234567">+90 216 123 45 67</a>
+            </li>
+          </ul>
+        </address>
+      </div>
+
+      <nav class="site-footer__col">
+        <h2 class="site-footer__title">Hot Menu</h2>
+        <ul class="menu-list">
+          <li><a href="#">Terminal Pizza</a></li>
+          <li><a href="#">5 Kişilik Hackathlon Pizza</a></li>
+          <li><a href="#">useEffect Tavuklu Pizza</a></li>
+          <li><a href="#">Beyaz Console Frosty</a></li>
+          <li><a href="#">Testler Geçti Mutlu Burger</a></li>
+          <li><a href="#">Position Absolute Acı Burger</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__title">Instagram</h2>
+        <ul class="insta-grid">
+          <li><img src="./assets/iteration-2/footer/insta/li-0.png" alt="Instagram gönderisi 1"></li>
+          <li><img src="./assets/iteration-2/footer/insta/li-1.png" alt="Instagram gönderisi 2"></li>
+          <li><img src="./assets/iteration-2/footer/insta/li-2.png" alt="Instagram gönderisi 3"></li>
+          <li><img src="./assets/iteration-2/footer/insta/li-3.png" alt="Instagram gönderisi 4"></li>
+          <li><img src="./assets/iteration-2/footer/insta/li-4.png" alt="Instagram gönderisi 5"></li>
+          <li><img src="./assets/iteration-2/footer/insta/li-5.png" alt="Instagram gönderisi 6"></li>
+        </ul>
       </div>
     </div>
-  </body>
+
+    <div class="site-footer__bottom">
+      <div class="site-footer__bottom-inner">
+        <p>&copy; 2023 Teknolojik Yemekler.</p>
+        <a href="#" class="social">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23 4.6a9 9 0 0 1-2.6.7 4.5 4.5 0 0 0 2-2.5 9 9 0 0 1-2.9 1.1A4.5 4.5 0 0 0 11.8 8 12.8 12.8 0 0 1 2.5 3.3a4.5 4.5 0 0 0 1.4 6 4.5 4.5 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1 18.3 12.8 12.8 0 0 0 7.9 20.3c8.3 0 12.8-6.9 12.8-12.8v-.6A9 9 0 0 0 23 4.6z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
 
 </html>
